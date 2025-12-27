@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: Segoe UI, sans-serif;
+  background: #f3f4f5;
+}
+
+.dashboard {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #1e3a8a;
+  color: rgb(250, 247, 247);
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  cursor: pointer;
+}
+
+.sidebar li.active {
+  background: rgba(255,255,255,0.2);
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+}
+thead tr {
+  border-bottom: 2px solid #d1d5db;
+}
+tbody tr {
+  border-bottom: 2px solid #d1d5db;
+}
+td {
+  background-color: #ffffff;
+}
+
+
+.present {
+  color: green;
+}
+
+.absent {
+  color: red;
+}
+/* attendance toggle button */
+.status-btn {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+/* present state */
+.status-btn.present {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+/* absent state */
+.status-btn.absent {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* thoda human touch */
+.status-btn:hover {
+  opacity: 0.85;
+}
+.date-selector {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.date-selector input[type="date"] {
+  padding: 5px 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
